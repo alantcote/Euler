@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"m":"euler","l":"io.github.alantcote.euler"},{"m":"euler","l":"io.github.alantcote.euler.utils"}];updateSearchResults();
